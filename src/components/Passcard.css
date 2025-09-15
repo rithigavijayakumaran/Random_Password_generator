@@ -1,0 +1,56 @@
+.type{
+  display: flex;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+.btn{
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  background-color: rgb(15, 15, 245);
+  color: white;
+}
+.textbox{
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+.h2{
+    color: red;
+    padding-top: 20px;
+}
+.container{
+    background-color: rgb(56, 52, 52);
+    height: 250px;
+    width: 500px;
+    border-radius: 50px;
+}
+.length{
+  color:white;
+  padding-left: 5px;
+}
+.numcheckbox{
+    color:white;
+}
+.elements{
+    display:flex;
+    justify-content: center;
+    gap: 15px;
+}
+.charcheckbox{
+    color:white;
+}
+.strength {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.strength.weak {
+  color: red;
+}
+
+.strength.medium {
+  color: orange;
+}
+
+.strength.strong {
+  color: green;
+}
